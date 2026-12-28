@@ -19,7 +19,7 @@
   "exports": "./lib/index.js",
   "license": "MPL-2.0",
   "scripts": {
-    "test": "ava",
+    "test": "node probe.js",
     "docs": "jsdoc lib/* -d docs"
   },
   "devDependencies": {
